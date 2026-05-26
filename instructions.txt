@@ -1,0 +1,77 @@
+INSTRUCTIONS FOR CHESS FINAL CODE
+----------------------------------
+
+
+Datatype Classes:
+-----------------
+Pawn - integer
+Bishop - float
+Rook - double
+Knight - character
+Queen - string
+
+
+Example of creating object:
+---------------------------
+Pawn myPawn; //creating object
+Pawn otherPawn = 5; //initializing object
+Pawn anotherPawn(5); //initializing object using constructor
+
+STRINGS (Queen) CAN ONLY BE INITIALIZED USING PARENTHESIS. YOU MUST DECALRE FIRST TO SET THE QUEEN EQUAL TO A STRING VALUE.
+
+Queen myQueen; //Valid creation
+Queen otherQueen("Hello World"); //Valid initialization
+
+Queen anotherQueen = "Hello World"; //NOT VALID 
+
+Queen oneMoreQueen;
+      oneMoreQueen = "Hello World"; //Valid, can only set equal to a string after declaration
+
+
+OSTREAM Syntax:
+----------------
+'promote' is my Ostream object.
+overloaded the '^' operator to output.
+I have an 'end()' function to create a new line.
+
+example: promote ^ myPawn ^ " is greater than " ^ otherPawn ^ promote.end();
+
+
+ISTREAM Syntax:
+----------------
+'defend' is my Istream Object.
+overloaded the '&' operator for input.
+
+examples:
+promote ^ "Enter value for Pawn 1: ";
+defend & pawn1;
+
+promote ^ "Enter Pawn 1 and Pawn 2: ";
+defend & pawn1 & pawn2;
+
+
+Overloading:
+-------------
+Each datatype class can do Object to Object operations and Object to Primitive operations. I DID NOT INCLUDE PRIMITIVE TO OBJECT OPERATIONS.
+
+Comparison operators: (will work for all datatypes)
+>, <, ==, >=, <=, !=
+
+Arithmetic operators: (all will work for Pawn, Bishop, Rook. Queen and Knight only can do addition)
++, -, /, *
+
+Primitive to Object operations example (WILL NOT WORK):
+pawn5  = 10  + pawn4; //wont run because object = int + object
+
+Object to Object operations example (will work):
+pawn1 = pawn2 + pawn3;
+
+Object to Primitive operations example (will work):
+pawn4 = pawn1 + 10;
+
+
+
+
+
+
+
